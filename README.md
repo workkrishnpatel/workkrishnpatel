@@ -25,7 +25,7 @@ Passionate about Data Science, Machine Learning, and Artificial Intelligence. In
 
 ## Featured Project
 
-### [yt-lecture-notes](https://github.com/workkrishnpatel/yt-lecture-notes)
+### [yt-lecture-notes](https://github.com/workkrishnpatel/yt-lecture-notes-)
 
 Python CLI that turns CampusX-style YouTube ML/DL whiteboard lectures into:
 
