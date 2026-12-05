@@ -23,6 +23,23 @@ Passionate about Data Science, Machine Learning, and Artificial Intelligence. In
 - Mathematical Modeling
 - AI Systems
 
+## Featured Project
+
+### [yt-lecture-notes](https://github.com/workkrishnpatel/yt-lecture-notes)
+
+Python CLI that turns CampusX-style YouTube ML/DL whiteboard lectures into:
+
+- an editable **16:9 PowerPoint (`.pptx`)** deck, and
+- a publication-grade **PDF study guide** with rendered LaTeX math, board screenshots, and Mermaid/SVG diagrams
+
+**Pipeline:** `yt-dlp` video download → Hinglish/English transcripts → OpenCV board-state extraction (SSIM + ink density + person filter) → Vision LLM synthesis (Gemini / GPT-4o) → WeasyPrint PDF + `python-pptx` slides.
+
+```bash
+pip install -r requirements.txt && pip install -e .
+cp .env.example .env   # set GOOGLE_API_KEY or OPENAI_API_KEY
+yt-lecture-notes --url "https://www.youtube.com/watch?v=VIDEO_ID" --format both
+```
+
 ## Current Focus
 
 - Building Machine Learning and Deep Learning projects
